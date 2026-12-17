@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f8faf9"/>
+      <stop offset="1" stop-color="#edf3f2"/>
+    </linearGradient>
+    <pattern id="soft-grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" fill="none" stroke="#1c5260" stroke-opacity=".035"/>
+    </pattern>
+    <radialGradient id="mist">
+      <stop stop-color="#c5dfd9" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#c5dfd9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#paper)"/>
+  <ellipse cx="1440" cy="50" rx="530" ry="440" fill="url(#mist)"/>
+  <ellipse cx="40" cy="940" rx="450" ry="330" fill="url(#mist)"/>
+  <path d="M1160 0c93 107 96 197 187 228 66 23 149 1 253-76V0Z" fill="#d8e9e5" fill-opacity=".36"/>
+  <path d="M0 847c169-75 253-52 353 49 34 34 75 69 137 104H0Z" fill="#d8e9e5" fill-opacity=".36"/>
+  <rect width="1600" height="1000" fill="url(#soft-grid)"/>
+  <path d="M1430 88h82v82" fill="none" stroke="#c6a45e" stroke-opacity=".26" stroke-width="2"/>
+  <circle cx="1482" cy="138" r="4" fill="#c6a45e" fill-opacity=".45"/>
+</svg>

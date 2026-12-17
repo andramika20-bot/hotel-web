@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="ocean" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#092b43"/>
+      <stop offset=".55" stop-color="#0b5960"/>
+      <stop offset="1" stop-color="#11776f"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#d6b36c" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#d6b36c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="72" height="72" patternUnits="userSpaceOnUse">
+      <path d="M72 0H0V72" fill="none" stroke="#fff" stroke-opacity=".055"/>
+      <circle cx="0" cy="0" r="2" fill="#d8bb7c" fill-opacity=".26"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#ocean)"/>
+  <ellipse cx="1260" cy="130" rx="480" ry="380" fill="url(#glow)"/>
+  <path d="M870 1000c190-240 114-445 335-588 129-84 264-68 395-197v785Z" fill="#fff" fill-opacity=".035"/>
+  <path d="M1035 1000c189-203 177-361 340-445 76-39 155-53 225-103v548Z" fill="#e1c47f" fill-opacity=".075"/>
+  <rect width="1600" height="1000" fill="url(#grid)"/>
+  <circle cx="1310" cy="625" r="228" fill="none" stroke="#e2c47e" stroke-opacity=".3" stroke-width="1.5"/>
+  <circle cx="1310" cy="625" r="190" fill="none" stroke="#e2c47e" stroke-opacity=".16"/>
+  <path d="M1162 625h296M1310 477v296" stroke="#e2c47e" stroke-opacity=".16"/>
+  <path d="M80 80h140M80 80v140M1520 920h-140m140 0V780" fill="none" stroke="#e2c47e" stroke-opacity=".55" stroke-width="2"/>
+</svg>

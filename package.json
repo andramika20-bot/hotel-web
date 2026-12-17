@@ -1,0 +1,26 @@
+{
+  "name": "hotel-web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "seed:dev-users": "node scripts/seed-dev-users.js",
+    "seed:dev-ledger": "node scripts/seed-dev-ledger.js",
+    "reset:dev-admin": "node scripts/reset-dev-admin.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "lucide-react": "^1.93.0",
+    "mysql2": "^3.26.7",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "eslint": "^9.39.5",
+    "eslint-config-next": "16.5.1"
+  }
+}
