@@ -11,6 +11,7 @@ const pool = mysql.createPool({
   connectionLimit: 10,
   queueLimit: 0,
   charset: "utf8mb4",
+  allowPublicKeyRetrieval: true, // MySQL 9 (caching_sha2_password) lewat jaringan privat Railway
   dateStrings: true,
 });
 

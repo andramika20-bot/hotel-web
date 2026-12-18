@@ -12,6 +12,7 @@ async function main() {
     password: process.env.DB_PASSWORD,
     database: process.env.DB_NAME,
     multipleStatements: true,
+    allowPublicKeyRetrieval: true, // MySQL 9 lewat jaringan privat Railway
   });
   try {
     const [rows] = await conn.query("SHOW TABLES LIKE 'users'");
